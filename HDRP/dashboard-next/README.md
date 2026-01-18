@@ -2,20 +2,27 @@
 
 Real-time DAG visualization dashboard for the HDRP research engine, built with Next.js 14, TypeScript, and React Flow.
 
-## Status: Step 1 Complete ✅
+## Status: Step 2 Complete ✅
 
-**Step 1: Project Initialization**
+**Step 1: Project Initialization** ✅
 - ✅ Next.js 14 with App Router
 - ✅ TypeScript with strict mode
 - ✅ Tailwind CSS configured
 - ✅ Basic project structure created
+
+**Step 2: shadcn/ui Setup** ✅
+- ✅ shadcn/ui configuration (components.json)
+- ✅ Tailwind config with shadcn/ui theme variables
+- ✅ CSS variables for dark mode support
+- ✅ Utility function (cn) for class merging
+- ✅ Core UI components: Button, Card, Badge, Skeleton
 
 ## Next Steps
 
 This is a multi-step implementation. Current status:
 
 1. ✅ **Step 1**: Initialize Next.js project structure
-2. ⏳ **Step 2**: Setup shadcn/ui with default theme
+2. ✅ **Step 2**: Setup shadcn/ui with default theme
 3. ⏳ **Step 3**: Create TypeScript type definitions
 4. ⏳ **Step 4**: Build log parser service
 5. ⏳ **Step 5**: Create API route for logs
